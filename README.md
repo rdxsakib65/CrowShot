@@ -24,8 +24,6 @@ pkg update && pkg upgrade -y
 pkg install root-repo tsu python git -y
 git clone https://github.com/rdxsakib65/CrowShot.git
 cd CrowShot
-unzip CrowShot.zip
-cd CrowShot
 pkg install root-repo tsu python iw wpa_supplicant -y
 sudo python3 crowshot.py -i wlan0 -s
 ```
